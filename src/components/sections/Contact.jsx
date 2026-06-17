@@ -19,9 +19,9 @@ function Contact() {
           </p>
 
           <div className="space-y-4 text-slate-400">
-            <p><strong>Email:</strong> yourmail@example.com</p>
-            <p><strong>GitHub:</strong> github.com/yourusername</p>
-            <p><strong>LinkedIn:</strong> linkedin.com/in/yourusername</p>
+            <p><strong>Email:</strong> rukhsadkhan786@gmail.com</p>
+            <p><strong>GitHub:</strong> github.com/rukhsad78692</p>
+            <p><strong>LinkedIn:</strong> linkedin.com/in/rukhsad-khan-0b7076bb</p>
           </div>
         </div>
 

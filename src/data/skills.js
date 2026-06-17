@@ -1,14 +1,14 @@
 const skills = [
-  "HTML",
-  "CSS",
-  "JavaScript",
+  "PHP",
+  "Laravel",
+  "Codeigniter",
   "React",
-  "Tailwind CSS",
   "Node.js",
-  "MongoDB",
-  "Git",
-  "GitHub",
-  "Figma",
+  "Next.js",
+  "MySQL",
+  "AWS",
+  "Javascript",
+  "git",
 ];
 
 export default skills;

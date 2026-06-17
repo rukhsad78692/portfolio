@@ -35,9 +35,7 @@ function About() {
             align="left"
           />
           <p className="text-slate-300 text-lg leading-relaxed mb-8">
-            I’m a passionate web developer focused on building clean, responsive, and modern web
-            experiences. I enjoy turning ideas into real products using frontend technologies and
-            thoughtful UI design.
+            Senior Software Developer with 9+ years of hands-on experience building, optimizing, and delivering scalable web applications across CRM, ERP, and HRMS domains. Expert in PHP (Laravel, CodeIgniter), MySQL, React, Node.js, and Next.js with deep experience in REST APIs, Microservices, API Gateway, Webhooks, WhatsApp Business API, and AWS. Consistently delivers high-performance, maintainable systems — improving response times by 35–40%, integrating complex third-party APIs, and working effectively across the full stack in both independent and collaborative team settings
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">

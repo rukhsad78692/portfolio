@@ -41,7 +41,7 @@ function Navbar({ theme, setTheme }) {
     <header className="sticky top-0 z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur border-b border-slate-200 dark:border-slate-800 transition-colors duration-300">
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         <h1 className="text-2xl font-bold tracking-wide text-slate-900 dark:text-white">
-          Rahul<span className="text-sky-400">.</span>
+          Rukhsad<span className="text-sky-400">.</span>
         </h1>
 
         <ul className="hidden md:flex gap-8 text-sm text-slate-700 dark:text-slate-300">
